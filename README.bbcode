@@ -1,0 +1,25 @@
+Lifts the 360 km/h (100 m/s) ceiling of the wheel suspension [b]Speed Limit[/b].
+
+[h2]Features[/h2]
+[list]
+[*]The slider goes up to the world's max speed for the grid size, at most 3600 km/h (1000 m/s). In vanilla-speed worlds nothing changes.
+[*]Works in multiplayer, including values above 360 km/h set by clients. Permission checks are the same as vanilla.
+[*]Terminal, toolbar actions and programmable blocks (the "Speed Limit" property) all use the new range.
+[*]Shows m/s and km/h like vanilla, and [i]Unlimited[/i] only at or above the world's max speed.
+[/list]
+
+[h2]Use at your own risk[/h2]
+This only lifts the limit; it does not make wheels stable at higher speeds. Wheel physics becomes unstable well below the cap: 1x1 wheels from about 150 m/s, and even 5x5 wheels before 1000 m/s. The speed limit is the only thing that keeps wheels from spinning up further, so set it no higher than your vehicle can handle.
+
+[h2]Notes[/h2]
+[list]
+[*]Safe to add or remove at any time; it saves no data of its own.
+[*]The game's own [i]Set Speed Limit[/i] toolbar dialog still labels 360 km/h and above as Unlimited. That text is hardcoded.
+[/list]
+
+[h2]Changes[/h2]
+[list]
+[*]Rewritten from scratch.
+[*]Fixed: suspension controls could disappear from the terminal (multiplayer clients, worlds loaded without wheels).
+[*]Fixed: values above 360 km/h set by multiplayer clients did not stick.
+[/list]
